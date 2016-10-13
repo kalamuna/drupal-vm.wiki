@@ -32,4 +32,6 @@ Make sure these tools are installed and running decently-recent versions:
     brew install ansible
     ```
 
-Now proceed to [[Installation|1.-Installation]].
+--
+
+Now proceed to [[Installation|1.-Installation]] »
