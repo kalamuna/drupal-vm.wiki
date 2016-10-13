@@ -32,4 +32,4 @@ Make sure these tools are installed and running decently-recent versions:
     brew install ansible
     ```
 
-Then proceed to [[Installation|1.-Installation]] and [[Site Setup|2.-Site-Setup]].
+Now proceed to [[Installation|1.-Installation]] and [[Site Setup|2.-Site-Setup]].
