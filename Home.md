@@ -2,7 +2,7 @@ Make sure these tools are installed and running decently-recent versions:
 
 1.  **VirtualBox** ([download](https://www.virtualbox.org/wiki/Downloads))
 
-1.  **Vagrant** ([download](https://www.vagrantup.com/downloads.html))
+1.  **Vagrant** <= 1.8.6 (download: [osx](https://releases.hashicorp.com/vagrant/1.8.6/vagrant_1.8.6.dmg) | [win](https://releases.hashicorp.com/vagrant/1.8.6/vagrant_1.8.6.msi) | [deb](https://releases.hashicorp.com/vagrant/1.8.6/vagrant_1.8.6_x86_64.deb) | [rpm](https://releases.hashicorp.com/vagrant/1.8.6/vagrant_1.8.6_x86_64.rpm))
 
 1.  **Vagrant Host Manager**, a Vagrant plugin that automatically updates your
     `/etc/hosts` file with the local site domains. Make sure Vagrant is
